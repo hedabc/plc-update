@@ -1,5 +1,5 @@
 {
-  "version": "2.1.8",
+  "version": "5.1",
   "url": "https://raw.githubusercontent.com/hedabc/plc-update/main/plc-latest.apk",
-  "notes": "修复pdf导出问题"
+  "notes": "上传步骤改为可跳过 [推送]"
 }
